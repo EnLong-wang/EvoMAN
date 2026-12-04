@@ -30,11 +30,11 @@ python -m pip install -r requirements.txt
 
 ## Pretrained Models
 
-Download the [EvoMAN pretrained weights](https://drive.google.com/file/d/1Nut6nALNsI9b3N31mpXO_3F9AOyhb42K/view?usp=sharing) and save the file as `weights/evoman.pt` in the repository. This is the default checkpoint path for inference.
+Download the [EvoMAN pretrained weights](https://drive.google.com/file/d/1Nut6nALNsI9b3N31mpXO_3F9AOyhb42K/view?usp=sharing) and save the file as `weights/evoman.pt` in the repository.
 
 ## Dataset Setting
 
-Organize paired infrared and visible frames by sequence. Corresponding frames must have matching filename stems and image dimensions.
+Organize paired infrared and visible frames by sequence.
 
 ```text
 dataset/
@@ -55,29 +55,9 @@ Replace `path/to/your/dataset` with the path to your paired test sequences.
 python test.py --test_root path/to/your/dataset
 ```
 
-The default output directory is `results/fused_rgb/`. Use `--output_dir` to change it, `--checkpoint` to load another checkpoint, or `--save_y` to save fused luminance.
-
-## Train
-
-For training from scratch, add one prepared V2E pseudo-event array for each visible frame at `<sequence>/vi_e/<frame_stem>.npy`. Use the source frame dimensions with array layout `[H, W]`, `[C, H, W]`, or `[H, W, C]`.
-
-```bash
-python train.py --train_root path/to/your/training_dataset
-```
-
-Training saves checkpoints in `checkpoints/`. The default crop is 256 by 256 pixels. Set `--crop_size` for smaller frames.
-
-To fine-tune the pretrained model on paired frames, skip event warm-up.
-
-```bash
-python train.py --train_root path/to/your/training_dataset --resume weights/evoman.pt --warmup_epochs 0
-```
-
-Both scripts compute infrared motion priors online by default. For prepared priors, store each single-channel array at `<sequence>/ir_m/<frame_stem>.npy` and pass `--use_cached_ir_prior`.
-
 ## Experimental Results
 
-### Infrared and Visible Video Fusion
+### Spatial Quality
 
 ![Qualitative fusion comparison across four datasets](fig/fusion.png)
 
