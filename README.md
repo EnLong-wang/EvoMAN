@@ -30,7 +30,7 @@ python -m pip install -r requirements.txt
 
 ## Pretrained Models
 
-The included [EvoMAN checkpoint](weights/evoman.pt) is the default checkpoint for inference.
+Download the [EvoMAN pretrained weights](https://drive.google.com/file/d/1Nut6nALNsI9b3N31mpXO_3F9AOyhb42K/view?usp=sharing) and save the file as `weights/evoman.pt` in the repository. This is the default checkpoint path for inference.
 
 ## Dataset Setting
 
