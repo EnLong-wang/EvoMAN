@@ -1,22 +1,24 @@
-# EvoMAN
+# 🎞️EvoMAN🎞️
 
-**EvoMAN: An Evolution-Driven Memory-Augmented Network for Infrared and Visible Video Fusion**
+[![Arxiv](https://img.shields.io/badge/Paper-Arxiv-purple)](https://www.python.org/)
+[![Python](https://img.shields.io/badge/Python-3.10-blue.svg)](https://www.python.org/)
+[![PyTorch](https://img.shields.io/badge/PyTorch-2.2.2-orange)](https://pytorch.org/)
 
-AAAI 2027
+### EvoMAN: An Evolution-Driven Memory-Augmented Network for Infrared and Visible Video Fusion
 
-Enlong Wang, Jiawei Li, Yunpeng Hua, Hongwei Yu, Yudong Zhang, Yuchen Ding, Xiaowen Zhang, Wei Wang, and Jiansheng Chen
+in 🎉AAAI 2027🎉
 
-<!-- Paper link -->
-
-## Framework
-
-EvoMAN extracts motion cues from infrared video and estimates event-based temporal cues from visible video. It combines these cues into a joint evolution prior that guides spatial fusion and retrieves relevant features from a bounded memory bank. The model uses both current frames and historical context to fuse the video stream.
+by [Enlong Wang](https://scholar.google.com/citations?user=NbgCmlUAAAAJ&hl=zh-CN), [Jiawei Li](https://scholar.google.com.hk/citations?user=xWy8RZEAAAAJ&hl=zh-CN), Yunpeng Hua, Hongwei Yu, Yudong Zhang, Yuchen Ding, Xiaowen Zhang, Wei Wang, and [Jiansheng Chen](https://scholar.google.com/citations?hl=zh-CN&user=A1gA9XIAAAAJ)
 
 ![Comparison of short-window fusion and EvoMAN's long-term memory](fig/intro.png)
 
+### ⛪Framework
+
+EvoMAN extracts motion cues from infrared video and estimates event-based temporal cues from visible video. It combines these cues into a joint evolution prior that guides spatial fusion and retrieves relevant features from a bounded memory bank. The model uses both current frames and historical context to fuse the video stream.
+
 ![EvoMAN architecture and memory pipeline](fig/pipeline.png)
 
-## Requirements
+### 🕹️Requirements
 
 - Python 3.10
 - PyTorch 2.2.2
@@ -28,11 +30,11 @@ Install the dependencies from the repository root.
 python -m pip install -r requirements.txt
 ```
 
-## Pretrained Models
+### 📦Pretrained Models
 
 Download the [EvoMAN pretrained weights](https://drive.google.com/file/d/1Nut6nALNsI9b3N31mpXO_3F9AOyhb42K/view?usp=sharing) and save the file as `weights/evoman.pt` in the repository.
 
-## Dataset Setting
+### 🎧Dataset Setting
 
 Organize paired infrared and visible frames by sequence.
 
@@ -47,7 +49,7 @@ dataset/
       000002.png
 ```
 
-## Test
+### 🖱️Test
 
 Replace `path/to/your/dataset` with the path to your paired test sequences.
 
@@ -55,23 +57,23 @@ Replace `path/to/your/dataset` with the path to your paired test sequences.
 python test.py --test_root path/to/your/dataset
 ```
 
-## Experimental Results
+### 💻Experimental Results
 
-### Spatial Quality
+#### Spatial Quality
 
 ![Qualitative fusion comparison across four datasets](fig/fusion.png)
 
-### Temporal Coherence
+#### Temporal Coherence
 
 ![Temporal slices sampled along the reference lines](fig/temporal1.png)
 
 ![Frame-wise difference maps for the temporal comparison](fig/temporal2.png)
 
-### Object Tracking
+#### Object Tracking
 
 ![Downstream object tracking comparison](fig/tracking.png)
 
-## Citation
+### 🎓Citation
 
 ```bibtex
 @inproceedings{wang2027evoman,
@@ -82,8 +84,10 @@ python test.py --test_root path/to/your/dataset
 }
 ```
 
-## Acknowledgements
+### 🧩Acknowledgements
 
-We thank the authors of [HDO](https://github.com/xiehousheng/HDO), [M3SVD](https://github.com/Linfeng-Tang/M3SVD), [NOT-156](https://rsidea.whu.edu.cn/NOT156_dataset.htm), and [VTMOT](https://github.com/wqw123wqw/PFTrack) for making their datasets available.
+We thank the authors of [HDO](https://github.com/xiehousheng/HDO), [M3SVD](https://github.com/Linfeng-Tang/M3SVD), [NOT-156](https://rsidea.whu.edu.cn/NOT156_dataset.htm), and [VTMOT](https://github.com/wqw123wqw/PFTrack) for making their datasets available, [V2E](https://github.com/SensorsINI/v2e) for their event generation implementation.
 
-## Contact
+### ♓Contact
+
+Contact **Enlong Wang** at **[feifeiyu935@163.com](mailto:feifeiyu935@163.com)**, or [open an issue](https://github.com/Enlong-wang/EvoMAN/issues) for questions about the project.
