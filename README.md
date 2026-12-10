@@ -10,7 +10,9 @@ in 🎉AAAI 2027🎉
 
 by [Enlong Wang](https://scholar.google.com/citations?user=NbgCmlUAAAAJ&hl=zh-CN), [Jiawei Li](https://scholar.google.com.hk/citations?user=xWy8RZEAAAAJ&hl=zh-CN), Yunpeng Hua, Hongwei Yu, Yudong Zhang, Yuchen Ding, Xiaowen Zhang, Wei Wang, and [Jiansheng Chen](https://scholar.google.com/citations?hl=zh-CN&user=A1gA9XIAAAAJ)
 
-![Comparison of short-window fusion and EvoMAN's long-term memory](fig/intro.png)
+<p align="center">
+  <img src="fig/intro.png" width="50%">
+</p>
 
 ### ⛪Framework
 
@@ -65,13 +67,19 @@ python test.py --test_root path/to/your/dataset
 
 #### Temporal Coherence
 
-![Temporal slices sampled along the reference lines](fig/temporal1.png)
+<p align="center">
+  <img src="fig/temporal1.png" width="50%">
+</p>
 
-![Frame-wise difference maps for the temporal comparison](fig/temporal2.png)
+<p align="center">
+  <img src="fig/temporal2.png" width="70%">
+</p>
 
 #### Object Tracking
 
-![Downstream object tracking comparison](fig/tracking.png)
+<p align="center">
+  <img src="fig/tracking.png" width="70%">
+</p>
 
 ### 🎓Citation
 
