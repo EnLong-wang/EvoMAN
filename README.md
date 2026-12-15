@@ -84,11 +84,11 @@ python test.py --test_root path/to/your/dataset
 ### 🎓Citation
 
 ```bibtex
-@inproceedings{wang2027evoman,
-  title     = {EvoMAN: An Evolution-Driven Memory-Augmented Network for Infrared and Visible Video Fusion},
-  author    = {Wang, Enlong and Li, Jiawei and Hua, Yunpeng and Yu, Hongwei and Zhang, Yudong and Ding, Yuchen and Zhang, Xiaowen and Wang, Wei and Chen, Jiansheng},
-  booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence},
-  year      = {2027}
+@article{wang2026evoman,
+  title={EvoMAN: An Evolution-Driven Memory-Augmented Network for Infrared and Visible Video Fusion},
+  author={Wang, Enlong and Li, Jiawei and Hua, Yunpeng and Yu, Hongwei and Zhang, Yudong and Ding, Yuchen and Zhang, Xiaowen and Wang, Wei and Chen, Jiansheng},
+  journal={arXiv preprint arXiv:2612.14183},
+  year={2026}
 }
 ```
 
